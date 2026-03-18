@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>لوفينغ هومز - Loving Homes | صالة الحلاقة والمنتجع</title>
+
+    <meta name="description" content="لوفينغ هومز صالة حلاقة ومنتجع فاخر للكلاب خدمات متميزة غرف مزودة بتدفئة وتبريد خدمة توصيل رعاية بيطرية 24 ساعة">
+
+    <meta name="keywords" content="منتجع كلاب فندق كلاب صالة حلاقة كلاب رعاية الكلاب Dog Resort Grooming Dogs">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="لوفينغ هومز - Loving Homes">
+    <meta property="og:description" content="أفضل وجهة فاخرة لرعاية كلبك العزيز">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Particles Background -->
+    <div id="particles-js"></div>
+
+    <!-- Zoom Controls -->
+    <div class="zoom-controls">
+        <button class="zoom-btn" id="zoomInBtn" onclick="zoomIn()" title="تكبير">+</button>
+        <button class="zoom-btn" id="zoomOutBtn" onclick="zoomOut()" title="تصغير">−</button>
+        <button class="zoom-btn" id="resetZoomBtn" onclick="resetZoom()" title="إعادة الضبط">⟲</button>
+    </div>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" onclick="scrollToTop()">↑</button>
+
+    <!-- WhatsApp Float -->
+    <a href="#" class="whatsapp-float" onclick="openWhatsApp()" title="تواصل عبر واتساب">💬</a>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget">
+        <button class="chat-toggle" id="chatToggle" onclick="toggleChat()">💭</button>
+        <div class="chat-box" id="chatBox">
+            <div class="chat-header">
+                <span>🚪 الدردشة</span>
+                <button onclick="toggleChat()" style="background:none;border:none;color:white;cursor:pointer;">✕</button>
+            </div>
+            <div class="chat-messages" id="chatMessages">
+                <p style="text-align:center;color:#888;margin:20px 0;">مرحباً! كيف يمكننا مساعدتك؟</p>
+            </div>
+            <div class="quick-questions" style="padding:10px;border-bottom:1px solid #eee;">
+                <button class="quick-question" style="background:var(--light-color);border:none;padding:5px 10px;margin:3px;border-radius:15px;cursor:pointer;font-size:0.8rem;">كيف أحجز؟</button>
+                <button class="quick-question" style="background:var(--light-color);border:none;padding:5px 10px;margin:3px;border-radius:15px;cursor:pointer;font-size:0.8rem;">الأسعار</button>
+                <button class="quick-question" style="background:var(--light-color);border:none;padding:5px 10px;margin:3px;border-radius:15px;cursor:pointer;font-size:0.8rem;">التواصل</button>
+            </div>
+            <div class="chat-input">
+                <input type="text" id="chatMessageInput" placeholder="اكتب رسالتك..." onkeypress="if(event.key==='Enter')sendChatMessage()">
+                <button onclick="sendChatMessage()" style="background:var(--primary-color);color:white;border:none;padding:10px 15px;border-radius:20px;cursor:pointer;">إرسال</button>
+            </div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+
+            <div class="logo">
+                <h1>🏠 لوفينغ هومز</h1>
+                <p>Loving Homes</p>
+            </div>
+
+            <!-- Search Box -->
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="بحث...">
+                <span class="search-icon">🔍</span>
+                <button id="voiceSearch" style="position:absolute;left:10px;background:none;border:none;cursor:pointer;font-size:1rem;">🎤</button>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+
+            <!-- Header Controls -->
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()" title="تبديل المظهر">🌙</button>
+                <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()">EN</button>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="gallery.html">الصور والفيديو</a></li>
+                    <li><a href="blog.html">النصائح</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                    <li><a href="booking.html" class="btn btn-primary" style="padding:8px 20px;margin:0;">احجز الآن</a></li>
+                </ul>
+            </nav>
+
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </div>
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <h2 data-lang="ar">مرحباً بكم في لوفينغ هومز</h2>
+            <h2 data-lang="en" style="display:none;">Welcome to Loving Homes</h2>
+            <p data-lang="ar">أفضل وجهة فاخرة لرعاية كلبك العزيز</p>
+            <p data-lang="en" style="display:none;">The finest luxury destination for your beloved dog</p>
+            <p class="tagline" data-lang="ar">صالة حلاقة ومنتجع • رعاية كاملة • حب وعناية</p>
+            <p class="tagline" data-lang="en" style="display:none;">Grooming Spa • Full Care • Love & Attention</p>
+
+            <div class="hero-buttons">
+                <a href="packages.html" class="btn btn-primary">استكشف باقاتنا</a>
+                <a href="booking.html" class="btn btn-secondary">احجز الآن</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Dog Age Calculator -->
+    <section class="content-section">
+        <div class="container">
+            <div class="calculator-widget scroll-animate">
+                <h3>🐕 آلة حاسبة عمر الكلاب</h3>
+                <p>أدخل عمر كلبك لمعرفة عمره البشري</p>
+                <div class="calculator-input">
+                    <input type="number" id="dogAge" placeholder="أدخل عمر الكلب (بالسنوات)" min="0" max="30">
+                    <button class="btn btn-primary" id="calculateAge" onclick="calculateDogAge()">احسب</button>
+                </div>
+                <div class="calculator-result" id="calcResult"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+
+        <div class="container">
+
+            <h2 data-lang="ar">لماذا تختارنا</h2>
+            <h2 data-lang="en" style="display:none;">Why Choose Us</h2>
+
+            <div class="features-grid">
+
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">🏨</div>
+                    <h3 data-lang="ar">إقامة فاخرة</h3>
+                    <h3 data-lang="en" style="display:none;">Luxury Stay</h3>
+                    <p>غرف مزودة بتدفئة وتبريد تحت الأرضية وتلفزيون</p>
+                </div>
+
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">🚗</div>
+                    <h3 data-lang="ar">خدمة التوصيل</h3>
+                    <h3 data-lang="en" style="display:none;">Delivery Service</h3>
+                    <p>نقل الكلاب من وإلى المكان مجاناً</p>
+                </div>
+
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">⚕️</div>
+                    <h3 data-lang="ar">رعاية بيطرية</h3>
+                    <h3 data-lang="en" style="display:none;">Veterinary Care</h3>
+                    <p>خدمات بيطرية متاحة على مدار 24 ساعة</p>
+                </div>
+
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">🌳</div>
+                    <h3 data-lang="ar">مراعي آمنة</h3>
+                    <h3 data-lang="en" style="display:none;">Safe Pastures</h3>
+                    <p>مراعي خارجية آمنة ومساحات خضراء كبيرة</p>
+                </div>
+
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">✂️</div>
+                    <h3 data-lang="ar">صالة حلاقة</h3>
+                    <h3 data-lang="en" style="display:none;">Grooming Salon</h3>
+                    <p>خدمات حلاقة وتنظيف احترافية متنوعة</p>
+                </div>
+
+                <div class="feature-card scroll-animate">
+                    <div class="feature-icon">🎯</div>
+                    <h3 data-lang="ar">أنشطة يومية</h3>
+                    <h3 data-lang="en" style="display:none;">Daily Activities</h3>
+                    <p>تمشية وأنشطة رياضية متنوعة يومياً</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="video-section">
+
+        <div class="container">
+
+
+
+        </div>
+    </section>
+
+    <section class="gallery-preview">
+
+        <div class="container">
+
+            <h2 data-lang="ar">معرض الصور</h2>
+            <h2 data-lang="en" style="display:none;">Photo Gallery</h2>
+
+            <div class="gallery-grid">
+
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWay-j2W5NTTqaDgVz7lV08AxJo9sYHu2t6g&s" loading="lazy" alt="كلب سعيد في المنتجع">
+
+                <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22?w=400" loading="lazy" alt="كلب يلعب">
+
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400" loading="lazy" alt="كلاب في الحديقة">
+
+                <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400" loading="lazy" alt="كلب في المنتجع">
+
+            </div>
+
+            <a href="gallery.html" class="btn btn-primary">شاهد المزيد</a>
+
+        </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="reviews-section">
+        <div class="container">
+            <h2 data-lang="ar">آراء عملائنا</h2>
+            <h2 data-lang="en" style="display:none;">Customer Reviews</h2>
+            <div class="reviews-grid" id="reviewsContainer">
+                <!-- Reviews will be loaded from JS -->
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section">
+
+        <div class="container">
+
+            <h2 data-lang="ar">احجز الآن واستمتع بخدمة متميزة</h2>
+            <h2 data-lang="en" style="display:none;">Book Now & Enjoy Premium Service</h2>
+
+            <p data-lang="ar">نحن هنا لرعاية كلبك العزيز كأنه فرد من العائلة</p>
+            <p data-lang="en" style="display:none;">We are here to care for your beloved dog as part of the family</p>
+
+            <a href="booking.html" class="btn btn-secondary">احجز الآن</a>
+
+        </div>
+    </section>
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-section">
+                    <h3>🏠 لوفينغ هومز</h3>
+                    <p>نقدم أفضل رعاية طبية ونفسية لكلبك العزيز</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-lang="ar">روابط سريعة</h3>
+                    <h3 data-lang="en" style="display:none;">Quick Links</h3>
+                    <ul>
+                        <li><a href="about.html">عن الشركة</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>خدماتنا</h3>
+                    <ul>
+                        <li>✂️ صالة حلاقة ومنتجع</li>
+                        <li>🏨 غرف إقامة فاخرة</li>
+                        <li>🚗 خدمة التوصيل</li>
+                        <li>⚕️ رعاية بيطرية 24 ساعة</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p>📞 الهاتف 0123456789</p>
+                    <p>📧 info@lovinghomes.com</p>
+                    <p>📍 المدينة - المنطقة الجديدة</p>
+                    <p>🕐Working hours 24/7</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <img src="" alt="صورة مكبرة">
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

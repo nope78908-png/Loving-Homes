@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الأسئلة الشائعة - لوفينغ هومز</title>
+    <meta name="description" content="الأسئلة الشائعة حول خدمات الإقامة والعناية بالكلاب في لوفينغ هومز">
+    <meta name="keywords" content="أسئلة شائعة, فندق كلاب, رعاية الكلاب, حلاقة الكلاب, منتجع كلاب">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .faq-answer {
+            display: none;
+        }
+        
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        
+        .faq-question {
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="zoom-controls">
+        <button class="zoom-btn" onclick="zoomIn()">+</button>
+        <button class="zoom-btn" onclick="zoomOut()">−</button>
+        <button class="zoom-btn" onclick="resetZoom()">⟲</button>
+    </div>
+
+    <button class="scroll-top" onclick="scrollToTop()">الأعلى</button>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🏠 لوفينغ هومز</h1>
+                <p>Loving Homes</p>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="gallery.html">الصور والفيديو</a></li>
+                    <li><a href="blog.html">النصائح</a></li>
+                    <li><a href="faq.html" class="active">الأسئلة الشائعة</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>الأسئلة الشائعة</h1>
+            <p>إجابات على أكثر الأسئلة شيوعاً حول خدمات لوفينغ هومز</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="content-card">
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <div class="faq-question">ما هي الخدمات التي تقدمونها</div>
+                        <div class="faq-answer">
+                            <p>نقدم مجموعة شاملة من الخدمات تشمل</p>
+                            <ul>
+                                <li>صالة حلاقة احترافية للكلاب</li>
+                                <li>خدمات الإقامة في غرف فاخرة</li>
+                                <li>التمشية في مراعٍ آمنة</li>
+                                <li>رعاية بيطرية على مدار 24 ساعة</li>
+                                <li>خدمة التوصيل من وإلى المنتجع</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">هل تقدمون خدمة التوصيل</div>
+                        <div class="faq-answer">
+                            <p>نعم نقدم خدمة توصيل الكلاب من وإلى المنتجع ضمن نطاق محدد وقد يتم ترتيب خدمة النقل لمسافات أطول مقابل رسوم إضافية</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">ما هي ساعات العمل</div>
+                        <div class="faq-answer">
+                            <p>نحن نعمل على مدار 24 ساعة طوال أيام الأسبوع ويمكنكم الحجز في أي وقت</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">هل الغرف مزودة بتدفئة وتبريد</div>
+                        <div class="faq-answer">
+                            <p>نعم جميع الغرف مجهزة بنظام تدفئة وتبريد تحت الأرضية بالإضافة إلى تلفزيون لضمان راحة الكلاب أثناء الإقامة</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">هل تتوفر رعاية بيطرية</div>
+                        <div class="faq-answer">
+                            <p>نعم تتوفر خدمات بيطرية على مدار 24 ساعة ويشرف على الكلاب فريق من الأطباء البيطريين المتخصصين</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">ما هي الباقات المتاحة</div>
+                        <div class="faq-answer">
+                            <p>نقدم ثلاث باقات رئيسية</p>
+                            <ul>
+                                <li><strong>الباقة المميزة</strong> المشي أربع مرات يومياً وأربع أنشطة ومساحة عشب خاصة وتحديثات يومية</li>
+                                <li><strong>الباقة الكلاسيكية</strong> المشي ثلاث مرات يومياً وثلاثة أنشطة وحظيرة داخلية وجلسة حلاقة</li>
+                                <li><strong>باقة اليوم</strong> المشي مرتين يومياً ومنطقة لعب خارجية ومسار رشاقة</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">هل يمكنني تخصيص باقة</div>
+                        <div class="faq-answer">
+                            <p>نعم يمكن توفير باقات مخصصة حسب احتياجات الكلب أو مدة الإقامة يرجى التواصل معنا لمعرفة التفاصيل</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">كيف يمكنني حجز موعد</div>
+                        <div class="faq-answer">
+                            <p>يمكنكم الحجز من خلال</p>
+                            <ul>
+                                <li>ملء نموذج التواصل في الموقع</li>
+                                <li>الاتصال بنا مباشرة عبر الهاتف</li>
+                                <li>زيارة المنتجع</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">ما هي سياسة الإلغاء</div>
+                        <div class="faq-answer">
+                            <p>يمكن إلغاء الحجز قبل 24 ساعة من الموعد دون أي رسوم وقد يتم فرض رسوم في حال الإلغاء قبل أقل من 24 ساعة</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">هل تقبلون جميع سلالات الكلاب</div>
+                        <div class="faq-answer">
+                            <p>نعم نرحب بجميع السلالات والأحجام وقد تم تجهيز المرافق لاستقبال الكلاب الصغيرة والكبيرة</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">هل توفرون تحديثات عن كلبي أثناء الإقامة</div>
+                        <div class="faq-answer">
+                            <p>نعم في الباقة المميزة نوفر صوراً وتحديثات يومية عن الكلاب ويمكن طلب تحديثات إضافية عند الحاجة</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">ما الذي يجب إحضاره عند الحضور</div>
+                        <div class="faq-answer">
+                            <p>ينصح بإحضار</p>
+                            <ul>
+                                <li>وثائق التطعيمات</li>
+                                <li>طعام الكلب المفضل إن وجد</li>
+                                <li>ألعاب أو أغراض مريحة للكلاب</li>
+                                <li>أي أدوية يحتاجها الكلب</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="highlight-box">
+                <h3>❓ لم تجد إجابة لسؤالك</h3>
+                <p>لا تتردد في التواصل معنا وسنكون سعداء بالإجابة عن جميع استفساراتك</p>
+                <a href="contact.html" class="btn btn-secondary">تواصل معنا</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>🏠 لوفينغ هومز</h3>
+                    <p>نقدم أفضل رعاية طبية ونفسية لكلبك العزيز</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="about.html">عن الشركة</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>خدماتنا</h3>
+                    <ul>
+                        <li>✂️ صالة حلاقة ومنتجع</li>
+                        <li>🏨 غرف بتدفئة وتبريد</li>
+                        <li>🚗 خدمة التوصيل</li>
+                        <li>⚕️ رعاية بيطرية 24 ساعة</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p>📞 الهاتف 0123456789</p>
+                    <p>📧 البريد info@lovinghomes.com</p>
+                    <p>📍 العنوان المدينة</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2026 - لوفينغ هومز</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.faq-question').forEach(item => {
+            item.addEventListener('click', () => {
+                item.parentElement.classList.toggle('active');
+            });
+        });
+        let currentZoom = 1;
+
+        function zoomIn() {
+            currentZoom += 0.1;
+            document.body.style.zoom = currentZoom;
+        }
+
+        function zoomOut() {
+            if (currentZoom > 0.5) {
+                currentZoom -= 0.1;
+                document.body.style.zoom = currentZoom;
+            }
+        }
+
+        function resetZoom() {
+            currentZoom = 1;
+            document.body.style.zoom = currentZoom;
+        }
+
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        function toggleMobileMenu() {
+            const nav = document.querySelector('.main-nav');
+            if (nav) nav.classList.toggle('active');
+        }
+    </script>
+</body>
+
+</html>

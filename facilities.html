@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>المرافق - لوفينغ هومز</title>
+
+    <meta name="description" content="تعرف على مرافق لوفينغ هومز مثل غرف الإقامة المريحة والمراعي الخارجية وصالة الحلاقة والرعاية البيطرية">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="zoom-controls">
+        <button class="zoom-btn" onclick="zoomIn()" title="تكبير">+</button>
+        <button class="zoom-btn" onclick="zoomOut()" title="تصغير">−</button>
+        <button class="zoom-btn" onclick="resetZoom()" title="إعادة الضبط">⟲</button>
+    </div>
+
+    <button class="scroll-top" onclick="scrollToTop()">↑</button>
+    <a href="#" class="whatsapp-float" onclick="openWhatsApp()">💬</a>
+    <div class="chat-widget">
+        <button class="chat-toggle" onclick="toggleChat()">💭</button>
+        <div class="chat-box" id="chatBox">
+            <div class="chat-header"><span>الدردشة</span><button onclick="toggleChat()" style="background:none;border:none;color:white;">✕</button></div>
+            <div class="chat-messages">
+                <p>مرحباً!</p>
+            </div>
+            <div class="chat-input"><input type="text" placeholder="اكتب..."><button>إرسال</button></div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+
+            <div class="logo">
+                <h1>🏠 لوفينغ هومز</h1>
+                <p>Loving Homes</p>
+            </div>
+
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="facilities.html" class="active">المرافق</a></li>
+                    <li><a href="gallery.html">الصور والفيديو</a></li>
+                    <li><a href="blog.html">النصائح</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+
+            <div class="mobile-menu" onclick="toggleMobileMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>مرافقنا المتميزة</h1>
+            <p>تعرف على المرافق الحديثة التي نوفرها لراحة كلبك</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+
+        <div class="container">
+
+            <div class="content-card">
+                <h2>🏨 غرف الإقامة</h2>
+
+                <p>غرف فاخرة مجهزة بكل ما يحتاجه كلبك</p>
+
+                <ul>
+                    <li>تدفئة وتبريد تحت الأرضية</li>
+                    <li>تلفزيون LED</li>
+                    <li>أسرة مريحة خاصة</li>
+                    <li>إضاءة مناسبة</li>
+                    <li>تهوية ممتازة</li>
+                    <li>مراقبة بالكاميرات</li>
+                </ul>
+
+            </div>
+
+            <div class="facilities-list">
+
+                <div class="facility-item">
+                    <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?w=500" loading="lazy" alt="غرف إقامة الكلاب">
+                    <div class="facility-content">
+                        <h3>🏨 غرف الإقامة</h3>
+                        <p>غرف فاخرة مزودة بتدفئة وتبريد تحت الأرضية وتلفزيون</p>
+                    </div>
+                </div>
+
+                <div class="facility-item">
+                    <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?w=500" loading="lazy" alt="مراعي الكلاب">
+                    <div class="facility-content">
+                        <h3>🌳 المراعي الخارجية</h3>
+                        <p>مساحات خضراء واسعة وآمنة للعب والتمشية</p>
+                    </div>
+                </div>
+
+                <div class="facility-item">
+                    <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?w=500" loading="lazy" alt="صالة حلاقة الكلاب">
+                    <div class="facility-content">
+                        <h3>✂️ صالة الحلاقة</h3>
+                        <p>صالة حلاقة مجهزة بأحدث المعدات والمنتجات</p>
+                    </div>
+                </div>
+
+                <div class="facility-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRWay-j2W5NTTqaDgVz7lV08AxJo9sYHu2t6g&s" loading="lazy" alt="الرعاية البيطرية">
+                    <div class="facility-content">
+                        <h3>⚕️ الرعاية البيطرية</h3>
+                        <p>عيادة بيطرية متكاملة تعمل على مدار 24 ساعة</p>
+                    </div>
+                </div>
+
+                <div class="facility-item">
+                    <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22?w=500" loading="lazy" alt="حظيرة اللعب">
+                    <div class="facility-content">
+                        <h3>🎾 حظيرة اللعب الداخلية</h3>
+                        <p>مساحات آمنة ومغلقة للعب والنشاط</p>
+                    </div>
+                </div>
+
+                <div class="facility-item">
+                    <img src="https://images.unsplash.com/photo-1535930483905-2c6d4304eea8?w=500" loading="lazy" alt="مسار الرشاقة">
+                    <div class="facility-content">
+                        <h3>🏃 مسار الرشاقة</h3>
+                        <p>مسار تمارين ومعدات رياضية للكلاب</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="content-card">
+
+                <h2>🌳 المراعي الخارجية</h2>
+
+                <p>مراعٍ خارجية آمنة ومسيجة للتمشية واللعب</p>
+
+                <ul>
+                    <li>سياج أمني عالي</li>
+                    <li>مساحات خضراء واسعة</li>
+                    <li>أشجار ظل طبيعية</li>
+                    <li>مسارات مخصصة للتمشية</li>
+                    <li>مناطق لعب متنوعة</li>
+                    <li>إشراف مستمر</li>
+                </ul>
+
+            </div>
+
+            <div class="content-card">
+
+                <h2>🌲 التمشية في الطبيعة</h2>
+
+                <p>نوفر مسيرات ممتعة في الطبيعة المحيطة</p>
+
+                <ul>
+                    <li>مسارات آمنة في الطبيعة</li>
+                    <li>أنشطة شم للكلاب</li>
+                    <li>إشراف متخصص</li>
+                    <li>تمارين ونشاطات مفيدة</li>
+                </ul>
+
+            </div>
+
+            <div class="content-card">
+
+                <h2>🎾 مساحات اللعب</h2>
+
+                <ul>
+                    <li>مساحة عشب خاصة للكلاب</li>
+                    <li>حظيرة لعب داخلية آمنة</li>
+                    <li>منطقة رمل للعب والحفر</li>
+                    <li>مسار رشاقة وتمارين</li>
+                    <li>منطقة استرخاء هادئة</li>
+                </ul>
+
+            </div>
+
+            <div class="content-card">
+
+                <h2>🏥 المرافق الطبية</h2>
+
+                <ul>
+                    <li>عيادة بيطرية متكاملة</li>
+                    <li>أطباء بيطريون متاحون 24 ساعة</li>
+                    <li>غرفة طوارئ</li>
+                    <li>معدات طبية حديثة</li>
+                    <li>صيدلية متخصصة</li>
+                </ul>
+
+            </div>
+
+            <div class="highlight-box">
+
+                <h3>📞 زرنا أو تواصل معنا</h3>
+
+                <p>يمكنك زيارة لوفينغ هومز أو التواصل معنا لحجز خدمة</p>
+
+                <a href="contact.html" class="btn btn-secondary">تواصل معنا</a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+
+        <div class="container">
+
+            <div class="footer-grid">
+
+                <div class="footer-section">
+                    <h3>🏠 لوفينغ هومز</h3>
+                    <p>نقدم أفضل رعاية واهتمام لكلبك</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="about.html">عن الشركة</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>خدماتنا</h3>
+                    <ul>
+                        <li>✂️ صالة حلاقة</li>
+                        <li>🏨 غرف إقامة فاخرة</li>
+                        <li>🚗 خدمة التوصيل</li>
+                        <li>⚕️ رعاية بيطرية</li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p>📞 الهاتف 0123456789</p>
+                    <p>📧 info@lovinghomes.com</p>
+                    <p>📍 المدينة</p>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

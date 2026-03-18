@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الصور - لوفينغ هومز</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* تنسيق إضافي لضمان ظهور الفيديوهات بشكل طولي متناسق */
+        
+        .video-wrapper {
+            position: relative;
+            padding-bottom: 177%;
+            /* تناسب فيديوهات Shorts */
+            height: 0;
+            overflow: hidden;
+            border-radius: 15px;
+            background: #000;
+            margin-bottom: 10px;
+        }
+        
+        .video-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+        
+        .video-card {
+            text-align: center;
+        }
+        
+        .video-card h3 {
+            font-size: 1rem;
+            margin-top: 10px;
+            color: #2d5a27;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="particles-js"></div>
+
+    <div class="zoom-controls">
+        <button class="zoom-btn" onclick="zoomIn()">+</button>
+        <button class="zoom-btn" onclick="zoomOut()">−</button>
+        <button class="zoom-btn" onclick="resetZoom()">⟲</button>
+    </div>
+    <button class="scroll-top" onclick="scrollToTop()">↑</button>
+    <a href="#" class="whatsapp-float" onclick="openWhatsApp()">💬</a>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🏠 لوفينغ هومز</h1>
+            </div>
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="بحث...">
+                <span class="search-icon">🔍</span>
+            </div>
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">🌙</button>
+                <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()">EN</button>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="gallery.html" class="active">الصور</a></li>
+                    <li><a href="blog.html">النصائح</a></li>
+                    <li><a href="faq.html">الأسئلة</a></li>
+                    <li><a href="contact.html">تواصل</a></li>
+                    <li><a href="booking.html" class="btn btn-primary">احجز</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu" onclick="toggleMobileMenu()"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>معرض الصور والفيديو</h1>
+        </div>
+    </section>
+
+    <section class="gallery-page">
+        <div class="container">
+
+            <h2 style="text-align: center; margin-bottom: 30px; color: #2d5a27;">🎬 مقاطع الفيديو</h2>
+            <div class="gallery-grid" style="margin-bottom: 50px;">
+
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/9vu50ZAHsT4" allowfullscreen></iframe>
+                    </div>
+                    <h3>وقت السباحة 🏊‍♂️</h3>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/YKgTDShInwQ" allowfullscreen></iframe>
+                    </div>
+                    <h3>أصدقاؤنا الصغار 🐾</h3>
+                </div>
+
+                <div class="video-card">
+                    <div class="video-wrapper">
+                        <iframe src="https://www.youtube.com/embed/N31kle6l2CM" allowfullscreen></iframe>
+                    </div>
+                    <h3>جلسة الحلاقة ✂️</h3>
+                </div>
+
+            </div>
+
+            <hr style="border: 1px solid #eee; margin-bottom: 40px;">
+
+            <h2 style="text-align: center; margin-bottom: 30px; color: #2d5a27;">📸 الصور</h2>
+            <div class="gallery-grid">
+                <img src="https://img.mstaml.com/i168916761086720045/%D8%B4%D8%A7%D9%87%D8%AF-%D8%B5%D9%88%D8%B1-%D9%83%D9%84%D8%A7%D8%A8-%D9%83%D9%8A%D9%88%D8%AA-%D8%A8%D8%A3%D9%86%D9%88%D8%A7%D8%B9%D9%87%D8%A7-%D9%88%D8%AE%D8%B5%D8%A7%D8%A6%D8%B5%D9%87%D8%A7-%D8%A7%D9%84%D9%81%D8%B1%D9%8A%D8%AF%D8%A9-%D9%83%D9%84%D8%A8-%D8%A8%D8%B4%D8%B9%D8%B1-%D9%83%D8%AB%D9%8A%D9%81.jpg"
+                    alt="كلب">
+                <img src="https://images.unsplash.com/photo-1507149833265-60c372daea22?w=400" alt="كلب">
+                <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=400" alt="كلاب">
+                <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=400" alt="منتجع">
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>🏠 لوفينغ هومز</h3>
+                    <p>جميع الحقوق محفوظة © 2026</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الباقات - لوفينغ هومز</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="particles-js"></div>
+
+    <div class="zoom-controls">
+        <button class="zoom-btn" onclick="zoomIn()">+</button>
+        <button class="zoom-btn" onclick="zoomOut()">−</button>
+        <button class="zoom-btn" onclick="resetZoom()">⟲</button>
+    </div>
+    <button class="scroll-top" onclick="scrollToTop()">↑</button>
+    <a href="#" class="whatsapp-float" onclick="openWhatsApp()">💬</a>
+    <div class="chat-widget">
+        <button class="chat-toggle" onclick="toggleChat()">💭</button>
+        <div class="chat-box" id="chatBox">
+            <div class="chat-header"><span>الدردشة</span><button onclick="toggleChat()" style="background:none;border:none;color:white;">✕</button></div>
+            <div class="chat-messages">
+                <p style="text-align:center;color:#888;margin:20px 0;">مرحباً!</p>
+            </div>
+            <div class="chat-input"><input type="text" placeholder="اكتب رسالتك..."><button>إرسال</button></div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🏠 لوفينغ هومز</h1>
+                <p>Loving Homes</p>
+            </div>
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="بحث...">
+                <span class="search-icon">🔍</span>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">🌙</button>
+                <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()">EN</button>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html" class="active">الباقات</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="gallery.html">الصور</a></li>
+                    <li><a href="blog.html">النصائح</a></li>
+                    <li><a href="faq.html">الأسئلة</a></li>
+                    <li><a href="contact.html">تواصل</a></li>
+                    <li><a href="booking.html" class="btn btn-primary" style="padding:8px 15px;margin:0;">احجز</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu" onclick="toggleMobileMenu()"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>باقاتنا</h1>
+            <p>اختر ما يناسب كلبك</p>
+        </div>
+    </section>
+
+    <section class="packages-page">
+        <div class="container">
+            <div class="packages-grid">
+                <div class="package-card premium">
+                    <span class="badge">الأفضل</span>
+                    <h3>الباقة المميزة</h3>
+                    <p style="font-size:2rem;color:var(--primary-color);">500 ريال</p>
+                    <ul>
+                        <li>✓ إقامة 3 أيام</li>
+                        <li>✓ حلاقة كاملة</li>
+                        <li>✓ تمشية يومية</li>
+                        <li>✓ وجبات</li>
+                        <li>✓ مراقبة 24 ساعة</li>
+                    </ul>
+                    <a href="booking.html" class="btn btn-gold">احجز الآن</a>
+                </div>
+                <div class="package-card classic">
+                    <span class="badge">شائعة</span>
+                    <h3>الباقة الكلاسيكية</h3>
+                    <p style="font-size:2rem;color:var(--primary-color);">350 ريال</p>
+                    <ul>
+                        <li>✓ إقامة يومين</li>
+                        <li>✓ حلاقة أساسية</li>
+                        <li>✓ تمشية</li>
+                        <li>✓ وجبتان</li>
+                    </ul>
+                    <a href="booking.html" class="btn btn-silver">احجز الآن</a>
+                </div>
+                <div class="package-card daily">
+                    <span class="badge">يومية</span>
+                    <h3>باقة اليوم</h3>
+                    <p style="font-size:2rem;color:var(--primary-color);">150 ريال</p>
+                    <ul>
+                        <li>✓ يوم واحد</li>
+                        <li>✓ حلاقة خفيفة</li>
+                        <li>✓ تمشية</li>
+                    </ul>
+                    <a href="booking.html" class="btn btn-bronze">احجز الآن</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="calculator-widget">
+                <h3>🐕 آلة حاسبة عمر الكلاب</h3>
+                <div class="calculator-input">
+                    <input type="number" id="dogAge" placeholder="عمر الكلب">
+                    <button class="btn btn-primary" onclick="calculateDogAge()">احسب</button>
+                </div>
+                <div class="calculator-result" id="calcResult"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>🏠 لوفينغ هومز</h3>
+                </div>
+                <div class="footer-section">
+                    <p>📞 0123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 لوفينغ هومز</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

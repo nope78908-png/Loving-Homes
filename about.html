@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عن الشركة - لوفينغ هومز</title>
+    <meta name="description" content="تعرف على لوفينغ هومز - صالة الحلاقة والمنتجع الفاخر للكلاب">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="particles-js"></div>
+
+    <div class="zoom-controls">
+        <button class="zoom-btn" onclick="zoomIn()">+</button>
+        <button class="zoom-btn" onclick="zoomOut()">−</button>
+        <button class="zoom-btn" onclick="resetZoom()">⟲</button>
+    </div>
+    <button class="scroll-top" onclick="scrollToTop()">↑</button>
+    <a href="#" class="whatsapp-float" onclick="openWhatsApp()">💬</a>
+    <div class="chat-widget">
+        <button class="chat-toggle" onclick="toggleChat()">💭</button>
+        <div class="chat-box" id="chatBox">
+            <div class="chat-header"><span>🚪 الدردشة</span><button onclick="toggleChat()" style="background:none;border:none;color:white;cursor:pointer;">✕</button></div>
+            <div class="chat-messages">
+                <p style="text-align:center;color:#888;margin:20px 0;">مرحباً! كيف يمكننا مساعدتك؟</p>
+            </div>
+            <div class="chat-input"><input type="text" placeholder="اكتب رسالتك..."><button>إرسال</button></div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🏠 لوفينغ هومز</h1>
+                <p>Loving Homes</p>
+            </div>
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="بحث...">
+                <span class="search-icon">🔍</span>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">🌙</button>
+                <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()">EN</button>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html" class="active">عن الشركة</a></li>
+                    <li><a href="services.html">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="gallery.html">الصور والفيديو</a></li>
+                    <li><a href="blog.html">النصائح</a></li>
+                    <li><a href="faq.html">الأسئلة الشائعة</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                    <li><a href="booking.html" class="btn btn-primary" style="padding:8px 20px;margin:0;">احجز الآن</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu" onclick="toggleMobileMenu()"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>عن لوفينغ هومز</h1>
+            <p>نقدم أفضل رعاية ممكنة لكلبك العزيز</p>
+        </div>
+    </section>
+
+    <section class="content-section">
+        <div class="container">
+            <div class="content-card">
+                <div class="about-content">
+                    <div class="about-image"><img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600" alt="لوفينغ هومز"></div>
+                    <div class="about-text">
+                        <h2>من نحن</h2>
+                        <p>مرحباً بكم في لوفينغ هومز صالة الحلاقة والمنتجع الفاخر للكلاب</p>
+                        <p>نقدم خدمات رعاية شاملة ومتميزة لكلبك العزيز في بيئة آمنة ومريحة يقع المنتجع في موقع مميز يضمن الراحة والاهتمام بالحيوانات الأليفة</p>
+                        <p>فريقنا مكون من متخصصين في رعاية الحيوانات الأليفة مع خبرة طويلة في هذا المجال نلتزم بتقديم أفضل مستويات العناية لكل كلب</p>
+                        <div class="about-features">
+                            <div class="about-feature"><span>🏆</span><span>خبرة سنوات</span></div>
+                            <div class="about-feature"><span>⚕️</span><span>أطباء متخصصون</span></div>
+                            <div class="about-feature"><span>💚</span><span>رعاية واهتمام</span></div>
+                            <div class="about-feature"><span>⭐</span><span>خدمة مميزة</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>رؤيتنا ورسالتنا</h2>
+                <h3>🎯 رؤيتنا</h3>
+                <p>أن نكون الوجهة الأولى في مجال رعاية الكلاب وصالونات الحلاقة من خلال توفير بيئة آمنة ومريحة للحيوانات الأليفة</p>
+                <h3>📝 رسالتنا</h3>
+                <p>تقديم أفضل خدمات العناية والجمال للكلاب مع الاهتمام بصحتها النفسية والجسدية نؤمن أن كل كلب يستحق الحب والرعاية الكاملة</p>
+                <div class="info-box">
+                    <h4>💚 لماذا نحب ما نقوم به</h4>
+                    <p>كلبك ليس مجرد حيوان أليف بل هو جزء من العائلة لذلك نتعامل مع كل كلب وكأنه كلبنا الخاص ونوفر له أفضل رعاية ممكنة</p>
+                </div>
+            </div>
+
+            <div class="content-card">
+                <h2>خدماتنا الرئيسية</h2>
+                <ul>
+                    <li>✂️ <strong>صالة الحلاقة</strong> خدمات احترافية للتنظيف والتجميل</li>
+                    <li>🏨 <strong>الإقامة</strong> غرف مزودة بتدفئة وتبريد وتلفزيون</li>
+                    <li>🏃 <strong>التمشية</strong> مسيرات يومية في مراعي وغابات آمنة</li>
+                    <li>🎾 <strong>اللعب</strong> مساحات عشب خاصة وحظائر داخلية</li>
+                    <li>⚕️ <strong>الرعاية البيطرية</strong> خدمات متاحة على مدار 24 ساعة</li>
+                    <li>🚗 <strong>خدمة التوصيل</strong> نقل الكلاب من وإلى المكان</li>
+                </ul>
+            </div>
+
+            <div class="content-card">
+                <h2>فريقنا</h2>
+                <ul>
+                    <li>أطباء بيطريون مؤهلون بخبرة عالية</li>
+                    <li>مصففون محترفون للكلاب</li>
+                    <li>مدربون متخصصون في سلوك الكلاب</li>
+                    <li>خبراء في رعاية الحيوانات الأليفة</li>
+                </ul>
+                <p>فريقنا يحب الحيوانات ويعمل بشغف لتقديم أفضل مستوى من الرعاية لكل كلب</p>
+            </div>
+
+            <div class="reviews-section">
+                <h2>آراء عملائنا</h2>
+                <div class="reviews-grid" id="reviewsContainer"></div>
+            </div>
+
+            <div class="highlight-box">
+                <h3>📞 تواصل معنا</h3>
+                <p>نحن هنا لمساعدتك تواصل معنا لمعرفة المزيد عن خدماتنا أو لحجز موعد لكلبك</p>
+                <a href="contact.html" class="btn btn-secondary">تواصل الآن</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>🏠 لوفينغ هومز</h3>
+                    <p>نقدم أفضل رعاية طبية ونفسية لكلبك العزيز</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="about.html">عن الشركة</a></li>
+                        <li><a href="services.html">الخدمات</a></li>
+                        <li><a href="packages.html">الباقات</a></li>
+                        <li><a href="contact.html">تواصل معنا</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>خدماتنا</h3>
+                    <ul>
+                        <li>✂️ صالة حلاقة ومنتجع</li>
+                        <li>🏨 غرف إقامة فاخرة</li>
+                        <li>🚗 خدمة التوصيل</li>
+                        <li>⚕️ رعاية بيطرية 24 ساعة</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تواصل معنا</h3>
+                    <p>📞 الهاتف 0123456789</p>
+                    <p>📧 info@lovinghomes.com</p>
+                    <p>📍 المدينة</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

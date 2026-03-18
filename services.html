@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الخدمات - لوفينغ هومز</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        .page-loader.fade-out {
+            opacity: 0;
+            visibility: hidden;
+            transition: 0.5s;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-loader" id="pageLoader">
+        <div class="loader"></div>
+    </div>
+
+    <div id="particles-js"></div>
+    
+    <div class="zoom-controls">
+        <button class="zoom-btn" onclick="zoomIn()">+</button>
+        <button class="zoom-btn" onclick="zoomOut()">−</button>
+        <button class="zoom-btn" onclick="resetZoom()">⟲</button>
+    </div>
+
+    <button class="scroll-top" onclick="scrollToTop()">↑</button>
+    <a href="#" class="whatsapp-float" onclick="openWhatsApp()">💬</a>
+
+    <div class="chat-widget">
+        <button class="chat-toggle" onclick="toggleChat()">💭</button>
+        <div class="chat-box" id="chatBox">
+            <div class="chat-header"><span>الدردشة</span><button onclick="toggleChat()" style="background:none;border:none;color:white;">✕</button></div>
+            <div class="chat-messages">
+                <p>مرحباً!</p>
+            </div>
+            <div class="chat-input"><input type="text" placeholder="اكتب..."><button>إرسال</button></div>
+        </div>
+    </div>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🏠 لوفينغ هومز</h1>
+            </div>
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="بحث...">
+                <span class="search-icon">🔍</span>
+                <div class="search-results" id="searchResults"></div>
+            </div>
+            <div class="header-controls">
+                <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">🌙</button>
+                <button class="lang-toggle" id="langToggle" onclick="toggleLanguage()">EN</button>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن</a></li>
+                    <li><a href="services.html" class="active">الخدمات</a></li>
+                    <li><a href="packages.html">الباقات</a></li>
+                    <li><a href="facilities.html">المرافق</a></li>
+                    <li><a href="gallery.html">الصور</a></li>
+                    <li><a href="blog.html">النصائح</a></li>
+                    <li><a href="faq.html">الأسئلة</a></li>
+                    <li><a href="contact.html">تواصل</a></li>
+                    <li><a href="booking.html" class="btn btn-primary">احجز</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu" onclick="toggleMobileMenu()"><span></span><span></span><span></span></div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <h1>خدماتنا</h1>
+            <p>نقدم أفضل الخدمات لكلبك</p>
+        </div>
+    </section>
+
+    <section class="services-page">
+        <div class="container">
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">✂️</div>
+                    <h3>صالة الحلاقة</h3>
+                    <p>خدمات حلاقة احترافية</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏨</div>
+                    <h3>الإقامة</h3>
+                    <p>غرف فاخرة مراقبة 24 ساعة</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏃</div>
+                    <h3>التمشية</h3>
+                    <p>مسيرات يومية</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚕️</div>
+                    <h3>رعاية بيطرية</h3>
+                    <p>خدمة 24 ساعة</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🚗</div>
+                    <h3>التوصيل</h3>
+                    <p>مجاني</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h3>🏠 لوفينغ هومز</h3>
+                </div>
+                <div class="footer-section">
+                    <p>📞 0123456789</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>جميع الحقوق محفوظة © 2026 لوفينغ هومز</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        window.addEventListener('load', function() {
+            var loader = document.getElementById('pageLoader');
+            if (loader) {
+
+                loader.style.display = 'none';
+            }
+        });
+
+
+        setTimeout(function() {
+            var loader = document.getElementById('pageLoader');
+            if (loader) loader.style.display = 'none';
+        }, 5000);
+    </script>
+    
+    <script src="script.js"></script>
+</body>
+
+</html>
